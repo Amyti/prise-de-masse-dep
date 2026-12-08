@@ -1,0 +1,1102 @@
+{
+ "format": "menu-prise-de-masse-v1",
+ "semaine": "Menu de départ",
+ "aliments": {
+  "Pain complet": {
+   "kcal": 250,
+   "prot": 9,
+   "gluc": 43,
+   "lip": 3.5,
+   "rayon": "Boulangerie",
+   "achat": "pain 500 g",
+   "achat_g": 500,
+   "ajustable": true,
+   "piece": [
+    40,
+    "tranche",
+    "tranches"
+   ]
+  },
+  "Œufs": {
+   "kcal": 145,
+   "prot": 12.5,
+   "gluc": 0.7,
+   "lip": 10,
+   "rayon": "Frais",
+   "achat": "boîte de 12",
+   "achat_g": 720,
+   "piece": [
+    60,
+    "œuf",
+    "œufs"
+   ]
+  },
+  "Jus d'orange": {
+   "kcal": 45,
+   "prot": 0.7,
+   "gluc": 10,
+   "lip": 0.2,
+   "rayon": "Frais",
+   "achat": "bouteille 1 L",
+   "achat_g": 1000,
+   "ajustable": true
+  },
+  "Lait demi-écrémé": {
+   "kcal": 46,
+   "prot": 3.3,
+   "gluc": 4.8,
+   "lip": 1.6,
+   "rayon": "Frais",
+   "achat": "bouteille 1 L",
+   "achat_g": 1000,
+   "ajustable": true
+  },
+  "Chocolat en poudre": {
+   "kcal": 380,
+   "prot": 5,
+   "gluc": 80,
+   "lip": 3,
+   "rayon": "Épicerie",
+   "achat": "boîte 450 g",
+   "achat_g": 450,
+   "ajustable": true
+  },
+  "Confiture": {
+   "kcal": 250,
+   "prot": 0.4,
+   "gluc": 60,
+   "lip": 0.1,
+   "rayon": "Épicerie",
+   "achat": "pot 370 g",
+   "achat_g": 370,
+   "ajustable": true
+  },
+  "Jambon blanc": {
+   "kcal": 115,
+   "prot": 20,
+   "gluc": 1,
+   "lip": 3.5,
+   "rayon": "Frais",
+   "achat": "paquet 8 tranches",
+   "achat_g": 320,
+   "piece": [
+    40,
+    "tranche",
+    "tranches"
+   ]
+  },
+  "Emmental râpé": {
+   "kcal": 380,
+   "prot": 28,
+   "gluc": 0,
+   "lip": 30,
+   "rayon": "Frais",
+   "achat": "sachet 200 g",
+   "achat_g": 200
+  },
+  "Fromage blanc 3%": {
+   "kcal": 75,
+   "prot": 7.5,
+   "gluc": 4,
+   "lip": 3,
+   "rayon": "Frais",
+   "achat": "pot 1 kg",
+   "achat_g": 1000
+  },
+  "Crème fraîche légère": {
+   "kcal": 160,
+   "prot": 2.5,
+   "gluc": 4,
+   "lip": 15,
+   "rayon": "Frais",
+   "achat": "pot 20 cl",
+   "achat_g": 200
+  },
+  "Céréales (type corn flakes)": {
+   "kcal": 378,
+   "prot": 7,
+   "gluc": 84,
+   "lip": 0.9,
+   "rayon": "Épicerie",
+   "achat": "paquet 500 g",
+   "achat_g": 500,
+   "ajustable": true
+  },
+  "Compote de pomme": {
+   "kcal": 70,
+   "prot": 0.3,
+   "gluc": 16,
+   "lip": 0.2,
+   "rayon": "Épicerie",
+   "achat": "pack 4 x 100 g",
+   "achat_g": 400,
+   "piece": [
+    100,
+    "gourde",
+    "gourdes"
+   ]
+  },
+  "Pomme": {
+   "kcal": 52,
+   "prot": 0.3,
+   "gluc": 12,
+   "lip": 0.2,
+   "rayon": "Fruits et légumes",
+   "achat": "pomme",
+   "achat_g": 150,
+   "achat_pluriel": "pommes",
+   "piece": [
+    150,
+    "pomme",
+    "pommes"
+   ]
+  },
+  "Miel": {
+   "kcal": 320,
+   "prot": 0.3,
+   "gluc": 80,
+   "lip": 0,
+   "rayon": "Épicerie",
+   "achat": "pot 500 g",
+   "achat_g": 500,
+   "ajustable": true
+  },
+  "Riz (cru)": {
+   "kcal": 355,
+   "prot": 8,
+   "gluc": 78,
+   "lip": 0.8,
+   "rayon": "Épicerie",
+   "achat": "paquet 1 kg",
+   "achat_g": 1000,
+   "ajustable": true
+  },
+  "Pâtes (crues)": {
+   "kcal": 360,
+   "prot": 12.5,
+   "gluc": 72,
+   "lip": 1.5,
+   "rayon": "Épicerie",
+   "achat": "paquet 1 kg",
+   "achat_g": 1000,
+   "ajustable": true
+  },
+  "Pommes de terre (crues)": {
+   "kcal": 80,
+   "prot": 2,
+   "gluc": 17,
+   "lip": 0.1,
+   "rayon": "Fruits et légumes",
+   "achat": "filet 2,5 kg",
+   "achat_g": 2500,
+   "ajustable": true
+  },
+  "Tortillas de blé": {
+   "kcal": 300,
+   "prot": 8,
+   "gluc": 50,
+   "lip": 7,
+   "rayon": "Épicerie",
+   "achat": "paquet de 8",
+   "achat_g": 480,
+   "piece": [
+    60,
+    "tortilla",
+    "tortillas"
+   ]
+  },
+  "Blanc de poulet (cru)": {
+   "kcal": 110,
+   "prot": 23,
+   "gluc": 0,
+   "lip": 1.5,
+   "rayon": "Viande et poisson",
+   "achat": "barquette 1 kg",
+   "achat_g": 1000
+  },
+  "Steak haché 5% (cru)": {
+   "kcal": 125,
+   "prot": 21,
+   "gluc": 0,
+   "lip": 5,
+   "rayon": "Viande et poisson",
+   "achat": "boîte de 10 surgelés",
+   "achat_g": 1000,
+   "piece": [
+    100,
+    "steak",
+    "steaks"
+   ]
+  },
+  "Thon au naturel (égoutté)": {
+   "kcal": 115,
+   "prot": 26,
+   "gluc": 0,
+   "lip": 1,
+   "rayon": "Épicerie",
+   "achat": "boîte 140 g",
+   "achat_g": 112,
+   "piece": [
+    110,
+    "boîte",
+    "boîtes"
+   ]
+  },
+  "Haricots verts": {
+   "kcal": 30,
+   "prot": 2,
+   "gluc": 4,
+   "lip": 0.2,
+   "rayon": "Surgelés",
+   "achat": "sachet surgelé 1 kg",
+   "achat_g": 1000
+  },
+  "Petits pois": {
+   "kcal": 75,
+   "prot": 5,
+   "gluc": 11,
+   "lip": 0.4,
+   "rayon": "Surgelés",
+   "achat": "sachet surgelé 1 kg",
+   "achat_g": 1000
+  },
+  "Carottes": {
+   "kcal": 35,
+   "prot": 0.8,
+   "gluc": 7,
+   "lip": 0.2,
+   "rayon": "Fruits et légumes",
+   "achat": "sachet 1 kg",
+   "achat_g": 1000
+  },
+  "Tomate": {
+   "kcal": 18,
+   "prot": 0.9,
+   "gluc": 3,
+   "lip": 0.2,
+   "rayon": "Fruits et légumes",
+   "achat": "tomate",
+   "achat_g": 100,
+   "achat_pluriel": "tomates",
+   "piece": [
+    100,
+    "tomate",
+    "tomates"
+   ]
+  },
+  "Oignon": {
+   "kcal": 40,
+   "prot": 1,
+   "gluc": 8,
+   "lip": 0.1,
+   "rayon": "Fruits et légumes",
+   "achat": "oignon",
+   "achat_g": 100,
+   "achat_pluriel": "oignons",
+   "piece": [
+    100,
+    "oignon",
+    "oignons"
+   ]
+  },
+  "Coulis de tomate": {
+   "kcal": 35,
+   "prot": 1.5,
+   "gluc": 6,
+   "lip": 0.3,
+   "rayon": "Épicerie",
+   "achat": "brique 500 g",
+   "achat_g": 500
+  },
+  "Huile d'olive": {
+   "kcal": 900,
+   "prot": 0,
+   "gluc": 0,
+   "lip": 100,
+   "rayon": "Épicerie",
+   "achat": "bouteille 1 L",
+   "achat_g": 920,
+   "ajustable": true
+  },
+  "Beurre de cacahuète": {
+   "kcal": 600,
+   "prot": 25,
+   "gluc": 12,
+   "lip": 50,
+   "rayon": "Épicerie",
+   "achat": "pot 350 g",
+   "achat_g": 350,
+   "ajustable": true
+  },
+  "Amandes": {
+   "kcal": 610,
+   "prot": 21,
+   "gluc": 9,
+   "lip": 52,
+   "rayon": "Épicerie",
+   "achat": "sachet 200 g",
+   "achat_g": 200,
+   "ajustable": true
+  }
+ },
+ "repas": {
+  "pd_oeufs": {
+   "nom": "Œufs brouillés et tartines",
+   "minutes": 10,
+   "ingredients": [
+    [
+     "Œufs",
+     180
+    ],
+    [
+     "Pain complet",
+     120
+    ],
+    [
+     "Jus d'orange",
+     250
+    ]
+   ],
+   "etapes": [
+    "Casse les œufs dans un bol, sale, poivre et bats à la fourchette.",
+    "Verse dans une poêle antiadhésive à feu doux et remue sans arrêt 3 à 4 min.",
+    "Retire du feu quand c'est encore un peu crémeux.",
+    "Fais griller le pain et sers avec le jus d'orange."
+   ],
+   "astuce": "Ajoute une pincée de fromage râpé dans les œufs si tu aimes."
+  },
+  "pd_choco": {
+   "nom": "Tartines, chocolat chaud et œufs durs",
+   "minutes": 5,
+   "ingredients": [
+    [
+     "Pain complet",
+     150
+    ],
+    [
+     "Confiture",
+     40
+    ],
+    [
+     "Lait demi-écrémé",
+     400
+    ],
+    [
+     "Chocolat en poudre",
+     20
+    ],
+    [
+     "Œufs",
+     120
+    ]
+   ],
+   "etapes": [
+    "La veille au soir : plonge les œufs dans l'eau bouillante 10 min, passe-les sous l'eau froide et range-les au frigo.",
+    "Le matin, chauffe le lait 2 min au micro-ondes et mélange le chocolat en poudre.",
+    "Fais griller le pain et tartine la confiture.",
+    "Écale les œufs et sers le tout."
+   ],
+   "astuce": "Fais cuire 6 œufs durs d'un coup : ils se gardent 4 jours au frigo dans leur coquille."
+  },
+  "pd_omelette": {
+   "nom": "Omelette jambon fromage",
+   "minutes": 10,
+   "ingredients": [
+    [
+     "Œufs",
+     180
+    ],
+    [
+     "Jambon blanc",
+     50
+    ],
+    [
+     "Emmental râpé",
+     20
+    ],
+    [
+     "Pain complet",
+     100
+    ],
+    [
+     "Jus d'orange",
+     250
+    ]
+   ],
+   "etapes": [
+    "Bats les œufs avec sel et poivre, coupe le jambon en morceaux.",
+    "Verse les œufs dans une poêle antiadhésive chaude à feu moyen.",
+    "Quand le dessous a pris, ajoute le jambon et le fromage sur une moitié.",
+    "Plie l'omelette en deux et laisse fondre 1 min.",
+    "Sers avec le pain et le jus d'orange."
+   ],
+   "astuce": "Se mange aussi froide, roulée dans le pain, si tu es pressé."
+  },
+  "pd_cereales": {
+   "nom": "Fromage blanc, céréales et pomme",
+   "minutes": 3,
+   "ingredients": [
+    [
+     "Fromage blanc 3%",
+     300
+    ],
+    [
+     "Céréales (type corn flakes)",
+     80
+    ],
+    [
+     "Lait demi-écrémé",
+     200
+    ],
+    [
+     "Pomme",
+     150
+    ],
+    [
+     "Miel",
+     15
+    ]
+   ],
+   "etapes": [
+    "Verse le fromage blanc dans un grand bol.",
+    "Ajoute les céréales et le lait.",
+    "Coupe la pomme en petits morceaux par-dessus.",
+    "Termine avec le miel."
+   ],
+   "astuce": "Mets les céréales au dernier moment pour qu'elles restent croustillantes."
+  },
+  "pd_painperdu": {
+   "nom": "Pain perdu",
+   "minutes": 15,
+   "ingredients": [
+    [
+     "Pain complet",
+     150
+    ],
+    [
+     "Œufs",
+     120
+    ],
+    [
+     "Lait demi-écrémé",
+     150
+    ],
+    [
+     "Miel",
+     25
+    ],
+    [
+     "Jus d'orange",
+     250
+    ]
+   ],
+   "etapes": [
+    "Bats les œufs avec le lait dans une assiette creuse.",
+    "Coupe le pain en tranches et trempe-les des deux côtés.",
+    "Fais-les dorer 2 à 3 min par face dans une poêle antiadhésive à feu moyen.",
+    "Arrose de miel et sers avec le jus d'orange."
+   ],
+   "astuce": "Le pain rassis de la veille est parfait pour cette recette."
+  },
+  "riz_poulet": {
+   "nom": "Riz poulet haricots verts",
+   "minutes": 20,
+   "ingredients": [
+    [
+     "Riz (cru)",
+     150
+    ],
+    [
+     "Blanc de poulet (cru)",
+     180
+    ],
+    [
+     "Haricots verts",
+     150
+    ],
+    [
+     "Huile d'olive",
+     10
+    ]
+   ],
+   "etapes": [
+    "Cuis le riz 12 min dans une grande casserole d'eau bouillante salée.",
+    "Coupe le poulet en dés, assaisonne avec sel, poivre et paprika.",
+    "Chauffe l'huile à feu vif et fais dorer le poulet 6 à 8 min.",
+    "Cuis les haricots surgelés 8 min à la vapeur ou au micro-ondes.",
+    "Égoutte le riz et mets le tout dans ta boîte."
+   ],
+   "astuce": "Prépare 3 boîtes d'un coup le dimanche soir : elles se gardent 3 jours au frigo."
+  },
+  "bolo": {
+   "nom": "Pâtes bolognaise maison",
+   "minutes": 20,
+   "ingredients": [
+    [
+     "Pâtes (crues)",
+     175
+    ],
+    [
+     "Steak haché 5% (cru)",
+     150
+    ],
+    [
+     "Coulis de tomate",
+     150
+    ],
+    [
+     "Oignon",
+     50
+    ],
+    [
+     "Emmental râpé",
+     20
+    ]
+   ],
+   "etapes": [
+    "Émince l'oignon et fais-le revenir 3 min dans une poêle, sans matière grasse.",
+    "Ajoute la viande hachée et émiette-la à la spatule pendant 5 min.",
+    "Verse le coulis, sale, poivre, ajoute des herbes de Provence et laisse mijoter 10 min.",
+    "Cuis les pâtes 10 min dans l'eau bouillante salée.",
+    "Égoutte, mélange avec la sauce et ajoute le fromage."
+   ],
+   "astuce": "Fais une grande casserole de sauce pour 3 repas : elle se garde 3 jours au frigo et se congèle."
+  },
+  "poulet_pdt": {
+   "nom": "Poulet rôti pommes de terre carottes",
+   "minutes": 45,
+   "ingredients": [
+    [
+     "Blanc de poulet (cru)",
+     200
+    ],
+    [
+     "Pommes de terre (crues)",
+     550
+    ],
+    [
+     "Carottes",
+     150
+    ],
+    [
+     "Huile d'olive",
+     15
+    ]
+   ],
+   "etapes": [
+    "Préchauffe le four à 200 °C.",
+    "Coupe les pommes de terre en quartiers et les carottes en bâtonnets.",
+    "Mets-les dans un plat avec l'huile, sel, poivre et paprika, et mélange.",
+    "Pose le poulet assaisonné par-dessus.",
+    "Enfourne 40 min en remuant les légumes à mi-cuisson. Le poulet doit être blanc à cœur."
+   ],
+   "astuce": "Fais un plat double : le reste fait la gamelle du lendemain."
+  },
+  "pates_thon": {
+   "nom": "Pâtes tomate au thon",
+   "minutes": 15,
+   "ingredients": [
+    [
+     "Pâtes (crues)",
+     150
+    ],
+    [
+     "Thon au naturel (égoutté)",
+     110
+    ],
+    [
+     "Coulis de tomate",
+     150
+    ],
+    [
+     "Emmental râpé",
+     20
+    ],
+    [
+     "Huile d'olive",
+     10
+    ]
+   ],
+   "etapes": [
+    "Cuis les pâtes 10 min dans l'eau bouillante salée.",
+    "Chauffe le coulis avec l'huile 5 min dans une casserole.",
+    "Ajoute le thon émietté et laisse chauffer 2 min.",
+    "Égoutte les pâtes, mélange avec la sauce et ajoute le fromage."
+   ],
+   "astuce": "Une pincée d'herbes de Provence relève bien la sauce."
+  },
+  "hachis": {
+   "nom": "Hachis parmentier",
+   "minutes": 40,
+   "ingredients": [
+    [
+     "Pommes de terre (crues)",
+     450
+    ],
+    [
+     "Steak haché 5% (cru)",
+     150
+    ],
+    [
+     "Oignon",
+     50
+    ],
+    [
+     "Lait demi-écrémé",
+     100
+    ],
+    [
+     "Emmental râpé",
+     30
+    ],
+    [
+     "Huile d'olive",
+     5
+    ]
+   ],
+   "etapes": [
+    "Épluche les pommes de terre, coupe-les en morceaux et cuis-les 20 min dans l'eau salée.",
+    "Pendant ce temps, fais revenir l'oignon émincé dans l'huile, puis la viande 5 min. Sale et poivre.",
+    "Écrase les pommes de terre avec le lait chaud pour faire une purée.",
+    "Dans un plat : la viande au fond, la purée dessus, le fromage sur le tout.",
+    "Passe 10 min au four à 200 °C pour gratiner."
+   ],
+   "astuce": "Prépare un grand plat pour 3 repas, il se réchauffe très bien."
+  },
+  "pates_jambon": {
+   "nom": "Pâtes jambon crème",
+   "minutes": 15,
+   "ingredients": [
+    [
+     "Pâtes (crues)",
+     175
+    ],
+    [
+     "Jambon blanc",
+     100
+    ],
+    [
+     "Crème fraîche légère",
+     40
+    ],
+    [
+     "Emmental râpé",
+     20
+    ]
+   ],
+   "etapes": [
+    "Cuis les pâtes 10 min dans l'eau bouillante salée.",
+    "Coupe le jambon en lanières.",
+    "Égoutte les pâtes et remets-les dans la casserole à feu doux.",
+    "Ajoute la crème, le jambon et le fromage, mélange 1 min. Poivre."
+   ],
+   "astuce": "Garde un peu d'eau de cuisson si la sauce est trop épaisse."
+  },
+  "riz_cantonais": {
+   "nom": "Riz cantonais maison",
+   "minutes": 20,
+   "ingredients": [
+    [
+     "Riz (cru)",
+     150
+    ],
+    [
+     "Œufs",
+     120
+    ],
+    [
+     "Jambon blanc",
+     80
+    ],
+    [
+     "Petits pois",
+     100
+    ],
+    [
+     "Huile d'olive",
+     10
+    ]
+   ],
+   "etapes": [
+    "L'idéal est un riz cuit la veille et froid. Sinon, cuis-le 12 min et étale-le pour qu'il refroidisse.",
+    "Coupe le jambon en petits dés.",
+    "Chauffe l'huile à feu vif dans une grande poêle et fais revenir les petits pois 3 min.",
+    "Pousse-les sur le côté et brouille les œufs dans la poêle.",
+    "Ajoute le riz et le jambon, fais sauter 4 min et assaisonne de sauce soja."
+   ],
+   "astuce": "Un reste de poulet coupé en dés marche très bien à la place du jambon."
+  },
+  "wraps": {
+   "nom": "Wraps poulet tomate fromage",
+   "minutes": 15,
+   "ingredients": [
+    [
+     "Tortillas de blé",
+     180
+    ],
+    [
+     "Blanc de poulet (cru)",
+     150
+    ],
+    [
+     "Tomate",
+     100
+    ],
+    [
+     "Emmental râpé",
+     30
+    ],
+    [
+     "Huile d'olive",
+     5
+    ]
+   ],
+   "etapes": [
+    "Coupe le poulet en lanières et fais-le dorer 6 min dans l'huile avec sel, poivre et paprika.",
+    "Coupe la tomate en dés.",
+    "Chauffe les tortillas 20 secondes à la poêle ou au micro-ondes.",
+    "Garnis-les avec le poulet, la tomate et le fromage, puis roule bien serré."
+   ],
+   "astuce": "Emballe chaque wrap dans du papier alu pour la gamelle."
+  },
+  "steak_pdt": {
+   "nom": "Steak et pommes de terre sautées",
+   "minutes": 25,
+   "ingredients": [
+    [
+     "Pommes de terre (crues)",
+     500
+    ],
+    [
+     "Steak haché 5% (cru)",
+     150
+    ],
+    [
+     "Haricots verts",
+     150
+    ],
+    [
+     "Huile d'olive",
+     15
+    ]
+   ],
+   "etapes": [
+    "Coupe les pommes de terre en cubes de 1,5 cm, avec la peau, et sèche-les dans un torchon.",
+    "Chauffe l'huile dans une grande poêle à feu moyen et ajoute les cubes.",
+    "Cuis 10 min à couvert, puis 10 min sans couvercle en remuant, jusqu'à ce qu'ils soient dorés.",
+    "Cuis les steaks 3 min par face dans une autre poêle.",
+    "Cuis les haricots 8 min à la vapeur et sers."
+   ],
+   "astuce": "Sale les pommes de terre seulement à la fin, elles dorent mieux."
+  },
+  "sandwich_jambon": {
+   "nom": "Sandwich jambon fromage et pomme",
+   "minutes": 5,
+   "ingredients": [
+    [
+     "Pain complet",
+     120
+    ],
+    [
+     "Jambon blanc",
+     80
+    ],
+    [
+     "Emmental râpé",
+     30
+    ],
+    [
+     "Pomme",
+     150
+    ]
+   ],
+   "etapes": [
+    "Coupe le pain en deux.",
+    "Garnis avec le jambon et le fromage.",
+    "Emballe-le et prends la pomme à côté."
+   ],
+   "astuce": "Se prépare le matin en 2 min avant de partir."
+  },
+  "sandwich_thon": {
+   "nom": "Sandwich thon et compote",
+   "minutes": 5,
+   "ingredients": [
+    [
+     "Pain complet",
+     140
+    ],
+    [
+     "Thon au naturel (égoutté)",
+     110
+    ],
+    [
+     "Compote de pomme",
+     100
+    ]
+   ],
+   "etapes": [
+    "Égoutte le thon.",
+    "Écrase-le avec 1 cuillère à café de moutarde, sel et poivre.",
+    "Garnis le pain et emballe-le.",
+    "Prends une gourde de compote à côté."
+   ],
+   "astuce": "Ajoute de la salade ou une tomate si tu en as."
+  },
+  "tartines_pb": {
+   "nom": "Tartines beurre de cacahuète et lait",
+   "minutes": 3,
+   "ingredients": [
+    [
+     "Pain complet",
+     120
+    ],
+    [
+     "Beurre de cacahuète",
+     30
+    ],
+    [
+     "Lait demi-écrémé",
+     300
+    ]
+   ],
+   "etapes": [
+    "Fais griller le pain si tu veux.",
+    "Tartine le beurre de cacahuète.",
+    "Bois un grand verre de lait avec."
+   ],
+   "astuce": "Facile à emporter : fais les tartines en sandwich et prends une brique de lait."
+  },
+  "milkshake": {
+   "nom": "Milkshake chocolat cacahuète",
+   "minutes": 5,
+   "ingredients": [
+    [
+     "Lait demi-écrémé",
+     400
+    ],
+    [
+     "Fromage blanc 3%",
+     150
+    ],
+    [
+     "Beurre de cacahuète",
+     25
+    ],
+    [
+     "Miel",
+     20
+    ],
+    [
+     "Chocolat en poudre",
+     10
+    ]
+   ],
+   "etapes": [
+    "Verse tous les ingrédients dans un blender.",
+    "Mixe 30 secondes jusqu'à ce que ce soit lisse.",
+    "Bois-le tout de suite ou garde-le au frais dans une gourde."
+   ],
+   "astuce": "Sans blender : secoue fort dans un shaker ou un bocal bien fermé."
+  },
+  "croque": {
+   "nom": "Croque-monsieur et compote",
+   "minutes": 10,
+   "ingredients": [
+    [
+     "Pain complet",
+     140
+    ],
+    [
+     "Jambon blanc",
+     60
+    ],
+    [
+     "Emmental râpé",
+     30
+    ],
+    [
+     "Compote de pomme",
+     100
+    ]
+   ],
+   "etapes": [
+    "Coupe 4 tranches de pain.",
+    "Garnis-les de jambon et de fromage pour faire 2 croques.",
+    "Fais-les dorer 3 min par face dans une poêle à feu moyen, ou 8 min au four.",
+    "Sers avec la compote."
+   ],
+   "astuce": "À l'appareil à croque, c'est prêt en 4 min."
+  },
+  "pause_pomme": {
+   "nom": "Pain, amandes, pomme et brique de lait",
+   "minutes": 2,
+   "ingredients": [
+    [
+     "Pain complet",
+     80
+    ],
+    [
+     "Amandes",
+     30
+    ],
+    [
+     "Pomme",
+     150
+    ],
+    [
+     "Lait demi-écrémé",
+     250
+    ]
+   ],
+   "etapes": [
+    "Mets le pain, les amandes et la pomme dans ton sac.",
+    "Prends une petite brique de lait de 25 cl : elle tient sans frigo tant qu'elle n'est pas ouverte."
+   ],
+   "astuce": "Les amandes et les briques de lait se gardent dans le sac ou le camion toute la semaine."
+  },
+  "fb_miel": {
+   "nom": "Fromage blanc miel amandes",
+   "minutes": 2,
+   "ingredients": [
+    [
+     "Fromage blanc 3%",
+     250
+    ],
+    [
+     "Miel",
+     20
+    ],
+    [
+     "Amandes",
+     25
+    ]
+   ],
+   "etapes": [
+    "Verse le fromage blanc dans un bol.",
+    "Ajoute le miel et les amandes concassées."
+   ],
+   "astuce": "Le fromage blanc se digère lentement : tes muscles en profitent pendant la nuit."
+  },
+  "fb_compote": {
+   "nom": "Fromage blanc compote amandes",
+   "minutes": 2,
+   "ingredients": [
+    [
+     "Fromage blanc 3%",
+     250
+    ],
+    [
+     "Compote de pomme",
+     100
+    ],
+    [
+     "Amandes",
+     20
+    ]
+   ],
+   "etapes": [
+    "Verse le fromage blanc dans un bol.",
+    "Ajoute la compote et les amandes."
+   ],
+   "astuce": "Prêt en 1 min, parfait avant de dormir."
+  },
+  "fb_confiture": {
+   "nom": "Fromage blanc confiture et céréales",
+   "minutes": 2,
+   "ingredients": [
+    [
+     "Fromage blanc 3%",
+     250
+    ],
+    [
+     "Confiture",
+     30
+    ],
+    [
+     "Céréales (type corn flakes)",
+     30
+    ]
+   ],
+   "etapes": [
+    "Verse le fromage blanc dans un bol.",
+    "Ajoute la confiture et les céréales par-dessus."
+   ],
+   "astuce": "Change de confiture chaque semaine pour ne pas te lasser."
+  },
+  "lait_choco": {
+   "nom": "Chocolat chaud et amandes",
+   "minutes": 3,
+   "ingredients": [
+    [
+     "Lait demi-écrémé",
+     300
+    ],
+    [
+     "Chocolat en poudre",
+     20
+    ],
+    [
+     "Amandes",
+     25
+    ]
+   ],
+   "etapes": [
+    "Chauffe le lait 2 min au micro-ondes.",
+    "Mélange le chocolat en poudre.",
+    "Mange les amandes avec."
+   ],
+   "astuce": "Le lait apporte des protéines lentes, idéal avant de dormir."
+  }
+ },
+ "jours": {
+  "Lun": [
+   "pd_oeufs",
+   "riz_poulet",
+   "sandwich_thon",
+   "bolo",
+   "fb_miel"
+  ],
+  "Mar": [
+   "pd_cereales",
+   "wraps",
+   "tartines_pb",
+   "hachis",
+   "fb_compote"
+  ],
+  "Mer": [
+   "pd_choco",
+   "pates_thon",
+   "sandwich_jambon",
+   "steak_pdt",
+   "fb_confiture"
+  ],
+  "Jeu": [
+   "pd_omelette",
+   "poulet_pdt",
+   "pause_pomme",
+   "pates_jambon",
+   "lait_choco"
+  ],
+  "Ven": [
+   "pd_cereales",
+   "riz_poulet",
+   "sandwich_thon",
+   "riz_cantonais",
+   "fb_miel"
+  ],
+  "Sam": [
+   "pd_oeufs",
+   "bolo",
+   "tartines_pb",
+   "wraps",
+   "fb_compote"
+  ],
+  "Dim": [
+   "pd_painperdu",
+   "poulet_pdt",
+   "milkshake",
+   "croque",
+   "fb_confiture"
+  ]
+ }
+}
